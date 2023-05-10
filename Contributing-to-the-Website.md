@@ -27,3 +27,6 @@ With all of that out of the way, be sure to reopen your terminal after installin
   * If everything goes right, the locally hosted URL will show up in the Git Bash terminal.
 
 These are the same instructions as mentioned in the Jekyll docs here: [Jekyll - Quickstart](https://jekyllrb.com/docs/)
+
+# Where do I write stuff?
+So here's the cool part... EVERYTHING IS IN MARKDOWN! All the heavy lifting is done by everything else, all it needs is text.
