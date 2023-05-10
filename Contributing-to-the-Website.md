@@ -4,7 +4,7 @@ I personally had an issue with this myself, so this is for future contributors. 
 Here are some REQUIRED software perquisites if you want to build the website locally to see how it would look:
 * [Git Bash](https://git-scm.com/downloads)
 * [Jekyll](https://jekyllrb.com/docs/installation/)
-  * When installing Ruby, be sure to use Option 3 `MSYS2 and MINGW development toolchain` in the RubyInstaller2 for Windows terminal that shows up. Run `ridk enable` afterwards to activate MSYS2 tools on the command prompt.
+  * When installing Ruby, be sure to use Option 3 `MSYS2 and MINGW development toolchain` in the RubyInstaller2 for Windows terminal that shows up. Run `ridk enable` in a **new** terminal window afterwards to activate MSYS2 tools on the command prompt.
   * This is the documentation I followed when first setting up the website: [GitHub - Test site locally with Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)
 
 You might also have to install RVM manually, which is done with the following steps.
