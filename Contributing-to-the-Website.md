@@ -1,5 +1,6 @@
-I personally had an issue with this myself, so this is for future contributors.
+I personally had an issue with this myself, so this is for future contributors. I already fixed the gems file to use liquid 4.0.4 in the repository so it should work.
 
+# Software perquisites
 Here are some REQUIRED software perquisites if you want to build the website locally to see how it would look:
 * [Git Bash](https://git-scm.com/downloads)
 * [Jekyll](https://jekyllrb.com/docs/installation/)
@@ -15,6 +16,7 @@ You also have to install Liquid version 4.0.4 instead of 4.0.3, otherwise you wi
 You may also need to install webrick, which can be done by typing:
 * `bundle add webrick`
 
+# Running the website locally
 With all of that out of the way, be sure to reopen your terminal after installing all of that. Then, if everything is right all you need to do is set Git Bash to the cloned repository on your computer, then `bundle install`, then `bundle exec jekyll serve`. Here's how I did it as an example.
 
 1. So, since I'm using GitHub Desktop, all cloned repositories are located in `E:\Documents\GitHub` and the cloned repository address is `E:\Documents\GitHub\FinalityMC-web`
