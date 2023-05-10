@@ -30,3 +30,5 @@ These are the same instructions as mentioned in the Jekyll docs here: [Jekyll - 
 
 # Where do I write stuff?
 So here's the cool part... EVERYTHING IS IN MARKDOWN! All the heavy lifting is done by everything else, all it needs is text.
+* `index.md` is the homepage
+* Everything in the `docs` folder is for everything else, including children pages. 
