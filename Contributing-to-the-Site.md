@@ -17,5 +17,11 @@ You may also need to install webrick, which can be done by typing:
 
 With all of that out of the way, be sure to reopen your terminal after installing all of that. Then, if everything is right all you need to do is set Git Bash to the cloned repository on your computer, then `bundle install`, then `bundle exec jekyll serve`. Here's how I did it as an example.
 
-* So, since I'm using GitHub Desktop, all cloned repositories are located in `E:\Documents\GitHub` 
-If Git Bash says it does not have permission to write, try running it in Administrator even though it is advised against. However, for the life of me I CANNOT FIGURE OUT HOW TO DO IT THE RECOMMENDED WAY so I just right clicked Git Bash and clicked `Run as administrator` to save myself some headache.
+1. So, since I'm using GitHub Desktop, all cloned repositories are located in `E:\Documents\GitHub` and the cloned repository address is `E:\Documents\GitHub\FinalityMC-web`
+  * In Git Bash I would have to type `cd /e/Documents/GitHub/FinalityMC-web` then press Enter. If the directory address shows up in yellow text in the next pending user input line, good.
+2. Type `bundle install`
+  * If Git Bash says it does not have permission to write, try running it in Administrator even though it is advised against. However, for the life of me I CANNOT FIGURE OUT HOW TO DO IT THE RECOMMENDED WAY so I just right clicked Git Bash and clicked `Run as administrator` to save myself some headache.
+3. After it is done installing, type `bundle exec jekyll serve`
+  * If everything goes right, the locally hosted URL will show up in the Git Bash terminal.
+
+These are the same instructions as mentioned in the Jekyll docs here: [Jekyll - Quickstart](https://jekyllrb.com/docs/)
