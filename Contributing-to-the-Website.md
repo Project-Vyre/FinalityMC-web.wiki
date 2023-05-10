@@ -34,6 +34,8 @@ With all of that out of the way, be sure to reopen your terminal after installin
 3. After it is done installing, type `bundle exec jekyll serve`
   * If everything goes right, the locally hosted URL will show up in the Git Bash terminal.
 
+* Pass the `--livereload` option to serve to automatically refresh the page with each change you make to the source files: `bundle exec jekyll serve --livereload`
+
 These are the same instructions as mentioned in the Jekyll docs here: [Jekyll - Quickstart](https://jekyllrb.com/docs/)
 
 # Where do I write stuff?
