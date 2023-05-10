@@ -13,12 +13,15 @@ You might also have to install RVM manually, which is done with the following st
 2. After the keys are set, type `\curl -sSL https://get.rvm.io | bash -s stable --ruby` which installs RVM.
 
 <details>
-<summary>This may not apply anymore as the gem file has been configured by me to use liquid 4.0.4, but just in case you have to manually do all of this again...</summary> 
+
+<summary>This may not apply anymore as the gem file has been configured by me to use liquid 4.0.4, but just in case you have to manually do all of this again...</summary>
+
 You also have to install Liquid version 4.0.4 instead of 4.0.3, otherwise you will get an error that says something like `"undefined method: tainted"`. Now of course, this isn't exactly what was said, but this is what fixed it. The command to install v4.0.4 through Git Bash is below.
 * `install liquid -v 4.0.4`
 
 You may also need to install webrick, which can be done by typing:
 * `bundle add webrick`
+
 </details>
 
 # Running the website locally
