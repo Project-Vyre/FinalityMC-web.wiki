@@ -1,5 +1,21 @@
 I personally had an issue with this myself, so this is for future contributors.
 
 Here are some REQUIRED software perquisites if you want to build the website locally to see how it would look:
-* [Install Git Bash](https://git-scm.com/downloads)
-* [Install Jekyll](https://jekyllrb.com/docs/installation/)
+* [Git Bash](https://git-scm.com/downloads)
+* [Jekyll](https://jekyllrb.com/docs/installation/)
+  * This is the documentation I followed when first setting up the website: [GitHub - Test site locally with Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)
+
+You might also have to install RVM manually, which is done with the following steps.
+1. First step is to type / paste into Git Bash the following command: `gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB`
+2. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+
+You also have to install Liquid version 4.0.4 instead of 4.0.3, otherwise you will get an error that says something like `"undefined method: tainted"`. Now of course, this isn't exactly what was said, but this is what fixed it. The command to install v4.0.4 through Git Bash is below.
+* `install liquid -v 4.0.4`
+
+You may also need to install webrick, which can be done by typing:
+* `bundle add webrick`
+
+With all of that out of the way, be sure to reopen your terminal after installing all of that. Then, if everything is right all you need to do is set Git Bash to the cloned repository on your computer, then `bundle install`, then `bundle exec jekyll serve`. Here's how I did it as an example.
+
+* So, since I'm using GitHub Desktop, all cloned repositories are located in `E:\Documents\GitHub` 
+If Git Bash says it does not have permission to write, try running it in Administrator even though it is advised against. However, for the life of me I CANNOT FIGURE OUT HOW TO DO IT THE RECOMMENDED WAY so I just right clicked Git Bash and clicked `Run as administrator` to save myself some headache.
