@@ -8,8 +8,9 @@ Here are some REQUIRED software perquisites if you want to build the website loc
   * This is the documentation I followed when first setting up the website: [GitHub - Test site locally with Jekyll](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)
 
 You might also have to install RVM manually, which is done with the following steps.
-1. First step is to type / paste into Git Bash the following command: `gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB` this is required to install RVM! If the security keys don't match, then you won't be able to install RVM.
-2. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+1. First step is to type / paste into Git Bash the following command: `gpg --keyserver keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB` 
+  * This is required to install RVM! If the security keys don't match, then you won't be able to install RVM.
+2. After the keys are set, type `\curl -sSL https://get.rvm.io | bash -s stable --ruby` which installs RVM.
 
 You also have to install Liquid version 4.0.4 instead of 4.0.3, otherwise you will get an error that says something like `"undefined method: tainted"`. Now of course, this isn't exactly what was said, but this is what fixed it. The command to install v4.0.4 through Git Bash is below.
 * `install liquid -v 4.0.4`
